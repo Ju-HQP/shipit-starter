@@ -13,5 +13,5 @@ jobs:
           node-version: 24
       - run: npm ci
       - run: npm test
-      - run: tsc -p tsconfig.build.json
+      - run: npm run build
       
